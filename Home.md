@@ -2,7 +2,7 @@ site_slugsite_slugsite_slug
 
 
 
-
+![poke home](https://www.pokemon.com/static-assets/content-assets/cms2-pt-br/img/video-games/video-games/pokemon_home/pokemon-home-logo-169.jpg)
 [Home](https://www.pokemon.com/uk/)
 [Pokédex](https://www.pokemon.com/uk/pokedex/)
 [Video Games & Apps](https://www.pokemon.com/uk/pokemon-video-games/)
@@ -165,4 +165,5 @@ The Pokémon Company
 [About Our Company](https://corporate.pokemon.com/en-gb/)
 Careers
 [Select a Country/Region ](https://www.pokemon.com/uk/country-region/)
-Press Site
+Press Site![Indeedee #0806](https://assets.pokemon.com/assets/cms2/img/pokedex/full/876.png)
+
