@@ -133,7 +133,7 @@ Kick It Back to 1996 with Venusaur, Charizard, and Blastoise in Tera Raid Battle
 Kick It Back to 1996 with Venusaur, Charizard, and Blastoise in Tera Raid Battles
 Celebrate Pokémon Day by adding these iconic Pokémon to your team as they appear in 7-star Tera Raid battles in the Pokémon Scarlet and Pokémon Violet games.
 
-New Horizons in Pokémon GO
+New Horizons in Pokémon GOhttps://www.pokemon.com/static-assets/content-assets/cms2-pt-br/img/video-games/video-games/pokemon_home/pokemon-home-logo-169.jpg
 New Horizons in Pokémon GO
 Celebrate Pokémon Horizons: The Series with the debut of Charcadet and Pikachu wearing Cap’s hat.
 
@@ -163,7 +163,9 @@ The Pokémon Company
 [Parents Guide](https://www.pokemon.com/uk/parents-guide/)
 [Customer Service](https://www.pokemon.com/uk/customer-service/)
 [About Our Company](https://corporate.pokemon.com/en-gb/)
-Careers
+Careershttps://www.pokemon.com/static-assets/content-assets/cms2-pt-br/img/video-games/video-games/pokemon_home/pokemon-home-logo-169.jpg
 [Select a Country/Region ](https://www.pokemon.com/uk/country-region/)
 Press Site![Indeedee #0806](https://assets.pokemon.com/assets/cms2/img/pokedex/full/876.png)
+geracion pokemon
+![todas as gerações de pokemons](https://www.pokemon.com/static-assets/content-assets/cms2-pt-br/img/video-games/video-games/pokemon_home/inline/01-en.png)
 
